@@ -1,5 +1,8 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-
-    <style name="Theme.ContactCRUD" parent="android:Theme.Material.Light.NoActionBar" />
+    <style name="Theme.ContactCRUD"
+        parent="Theme.AppCompat.Light.DarkActionBar">
+        <item name="colorPrimary">#6200EE</item>
+        <item name="colorAccent">#03DAC5</item>
+    </style>
 </resources>
